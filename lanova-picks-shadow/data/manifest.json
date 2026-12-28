@@ -1,0 +1,377 @@
+{
+  "source": "https://data-api.binance.vision/api/v3/klines",
+  "downloaded_at_utc": "2026-12-28T02:31:23.292034+00:00",
+  "series": [
+    {
+      "coin": "BTC",
+      "symbol": "BTCUSDT",
+      "interval": "1d",
+      "bars": 2918,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "e784da9f4b0c1a117ece1362715bae0e7fea188b33b414d0857f35d6b23dcdaf",
+      "file": "data/BTCUSDT_1d.csv"
+    },
+    {
+      "coin": "BTC",
+      "symbol": "BTCUSDT",
+      "interval": "4h",
+      "bars": 17503,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "91f713cc95e2f15e7f6ed1149b4658ef8a492fe41808d7deb325c950307f0998",
+      "file": "data/BTCUSDT_4h.csv"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETHUSDT",
+      "interval": "1d",
+      "bars": 2918,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "ed216bc03d4f9beae6947056a9dbccd4e2dc4e59b060c9f208beadf483e09691",
+      "file": "data/ETHUSDT_1d.csv"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETHUSDT",
+      "interval": "4h",
+      "bars": 17503,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "4522ed28889269a5d488ba2febd3d3a3d5a85585a9019ba138386d72bbfcfe32",
+      "file": "data/ETHUSDT_4h.csv"
+    },
+    {
+      "coin": "SOL",
+      "symbol": "SOLUSDT",
+      "interval": "1d",
+      "bars": 2330,
+      "first_open_utc": "2020-08-11T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "4b4587fd40593bca14367b2167a40549dc228f19e3fb1be48a76a85860cf57d6",
+      "file": "data/SOLUSDT_1d.csv"
+    },
+    {
+      "coin": "SOL",
+      "symbol": "SOLUSDT",
+      "interval": "4h",
+      "bars": 13979,
+      "first_open_utc": "2020-08-11T04:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "b7e8e288ba785baa303192eb9f4b96df05ad70e3040e59516fae9d5a3682ad6c",
+      "file": "data/SOLUSDT_4h.csv"
+    },
+    {
+      "coin": "BNB",
+      "symbol": "BNBUSDT",
+      "interval": "1d",
+      "bars": 2918,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "16d073b1cad5641d184293fcbee0a4e36ed7ffad5f3ce7effa3082e3cfdffb64",
+      "file": "data/BNBUSDT_1d.csv"
+    },
+    {
+      "coin": "BNB",
+      "symbol": "BNBUSDT",
+      "interval": "4h",
+      "bars": 17503,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "9eedb4e0904ce1cbcbc5c51307bf15683fedd493b5985fc359f5ee94893abc4c",
+      "file": "data/BNBUSDT_4h.csv"
+    },
+    {
+      "coin": "XRP",
+      "symbol": "XRPUSDT",
+      "interval": "1d",
+      "bars": 2918,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "48f84d782f12dc1fec7a476629dbc86f7f87dab74a2ffa9e6a2f9cd433c13c78",
+      "file": "data/XRPUSDT_1d.csv"
+    },
+    {
+      "coin": "XRP",
+      "symbol": "XRPUSDT",
+      "interval": "4h",
+      "bars": 17503,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "b34a014764b2c7dec7f621362a57409a10daab3d8eadc4a9ce2c62e6cc70a0f7",
+      "file": "data/XRPUSDT_4h.csv"
+    },
+    {
+      "coin": "ADA",
+      "symbol": "ADAUSDT",
+      "interval": "1d",
+      "bars": 2918,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "a5e9fa5a8a0ce090a4475a5e58aeba71711eb72506545d0be827ead654e697be",
+      "file": "data/ADAUSDT_1d.csv"
+    },
+    {
+      "coin": "ADA",
+      "symbol": "ADAUSDT",
+      "interval": "4h",
+      "bars": 17503,
+      "first_open_utc": "2019-01-01T00:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "70a58a440c0e43cfd0ea354541939949a5adf7cfa88cc846bb110be17c7f1096",
+      "file": "data/ADAUSDT_4h.csv"
+    },
+    {
+      "coin": "AVAX",
+      "symbol": "AVAXUSDT",
+      "interval": "1d",
+      "bars": 2288,
+      "first_open_utc": "2020-09-22T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "4438173c0741546895fa738989b168b2aa898fc538d8522c9b336541c66f1b82",
+      "file": "data/AVAXUSDT_1d.csv"
+    },
+    {
+      "coin": "AVAX",
+      "symbol": "AVAXUSDT",
+      "interval": "4h",
+      "bars": 13727,
+      "first_open_utc": "2020-09-22T04:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "ff1a450261b2b1fdc4e1e59e0d2011de78ff2fdedfffd51a0b03c92f226f58d3",
+      "file": "data/AVAXUSDT_4h.csv"
+    },
+    {
+      "coin": "LINK",
+      "symbol": "LINKUSDT",
+      "interval": "1d",
+      "bars": 2903,
+      "first_open_utc": "2019-01-16T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "b0cbbe662e2c8e38be3ff3379e4fef888ef0a708916e207f318f760332f1c0b9",
+      "file": "data/LINKUSDT_1d.csv"
+    },
+    {
+      "coin": "LINK",
+      "symbol": "LINKUSDT",
+      "interval": "4h",
+      "bars": 17411,
+      "first_open_utc": "2019-01-16T08:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-03-12T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2019-05-15T00:00:00Z",
+          "missing_bars": 2
+        },
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "990fe98fc29d892235ba66c9e854cac59078d458b0181b9f1c10168d96b9feb8",
+      "file": "data/LINKUSDT_4h.csv"
+    },
+    {
+      "coin": "DOGE",
+      "symbol": "DOGEUSDT",
+      "interval": "1d",
+      "bars": 2733,
+      "first_open_utc": "2019-07-05T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "778dcc25b29a3e81651ae598437fdb986011c61e2aaefec049ef8338bb1deb7b",
+      "file": "data/DOGEUSDT_1d.csv"
+    },
+    {
+      "coin": "DOGE",
+      "symbol": "DOGEUSDT",
+      "interval": "4h",
+      "bars": 16393,
+      "first_open_utc": "2019-07-05T12:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [
+        {
+          "after": "2019-08-15T00:00:00Z",
+          "missing_bars": 1
+        },
+        {
+          "after": "2020-02-19T08:00:00Z",
+          "missing_bars": 1
+        }
+      ],
+      "ohlc_invariant_violations": 0,
+      "sha256": "8ee4ac293a93a117969d9f2a6a0b5a964fa454cde9b900a3887f4ef7d7b10dd8",
+      "file": "data/DOGEUSDT_4h.csv"
+    },
+    {
+      "coin": "SUI",
+      "symbol": "SUIUSDT",
+      "interval": "1d",
+      "bars": 1335,
+      "first_open_utc": "2023-05-03T00:00:00Z",
+      "last_open_utc": "2026-12-27T00:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "5fb27e01ec3c90671fdb1f02b0245a1d69cec206eef2135eb14e2e0abebd56e5",
+      "file": "data/SUIUSDT_1d.csv"
+    },
+    {
+      "coin": "SUI",
+      "symbol": "SUIUSDT",
+      "interval": "4h",
+      "bars": 8007,
+      "first_open_utc": "2023-05-03T12:00:00Z",
+      "last_open_utc": "2026-12-27T20:00:00Z",
+      "dropped_incomplete_bars": 1,
+      "gaps": [],
+      "ohlc_invariant_violations": 0,
+      "sha256": "b47d695c384ab433e005a8a3712fd4724687c439c1fefaf49a6a3b5286b9243f",
+      "file": "data/SUIUSDT_4h.csv"
+    }
+  ]
+}
