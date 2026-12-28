@@ -66,7 +66,7 @@ def main():
             rows, dropped = fetch(coin + "USDT", interval)
             path = os.path.join(OUT, f"{coin}USDT_{interval}.csv")
             with open(path, "w", newline="") as f:
-                w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+                w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
                 w.writeheader()
                 w.writerows(rows)
             step = INTERVAL_MS[interval]
