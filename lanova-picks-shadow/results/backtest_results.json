@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T02:38:28.612517+00:00",
+  "generated_at_utc": "2026-12-28T02:43:29.669320+00:00",
   "mode": "SHADOW / OFFLINE ONLY - not published",
   "model_version": "picks-shadow-lr-v1",
   "universe": [
@@ -23,7 +23,7 @@
       "first_open_utc": "2019-01-01T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "e784da9f4b0c1a117ece1362715bae0e7fea188b33b414d0857f35d6b23dcdaf"
+      "sha256": "40774789138c31ec455bc316611edf1d28a64f7e49106c50e4824d9cdc61f9a5"
     },
     {
       "symbol": "BTCUSDT",
@@ -49,7 +49,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "91f713cc95e2f15e7f6ed1149b4658ef8a492fe41808d7deb325c950307f0998"
+      "sha256": "434aec087ce99a8d09d9d25be6f0c9b6cccb8c9536be6079a6a623d7651863ea"
     },
     {
       "symbol": "ETHUSDT",
@@ -58,7 +58,7 @@
       "first_open_utc": "2019-01-01T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "ed216bc03d4f9beae6947056a9dbccd4e2dc4e59b060c9f208beadf483e09691"
+      "sha256": "870c642a65978c1de91039fedde4146c3dcaf02a97c7df76171d1201be39761a"
     },
     {
       "symbol": "ETHUSDT",
@@ -84,7 +84,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "4522ed28889269a5d488ba2febd3d3a3d5a85585a9019ba138386d72bbfcfe32"
+      "sha256": "0d08dafd03f66f82fe58b523650578229cfad44e13f5b33128121d38282224af"
     },
     {
       "symbol": "SOLUSDT",
@@ -93,7 +93,7 @@
       "first_open_utc": "2020-08-11T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "4b4587fd40593bca14367b2167a40549dc228f19e3fb1be48a76a85860cf57d6"
+      "sha256": "db0b5b06086edc6e370d59793a0c939f19ebda7116da1be9cdf7ef26c040b19c"
     },
     {
       "symbol": "SOLUSDT",
@@ -102,7 +102,7 @@
       "first_open_utc": "2020-08-11T04:00:00Z",
       "last_open_utc": "2026-12-27T20:00:00Z",
       "gaps": [],
-      "sha256": "b7e8e288ba785baa303192eb9f4b96df05ad70e3040e59516fae9d5a3682ad6c"
+      "sha256": "00238ed593b1836b8e224c9e5beeefecad2055810f0ca5d3ea069d8908d96ab8"
     },
     {
       "symbol": "BNBUSDT",
@@ -111,7 +111,7 @@
       "first_open_utc": "2019-01-01T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "16d073b1cad5641d184293fcbee0a4e36ed7ffad5f3ce7effa3082e3cfdffb64"
+      "sha256": "4d77a05ebbe6c6664ee2b11b0984cdd307248d14a58d5e6593fe1b8fe946ef14"
     },
     {
       "symbol": "BNBUSDT",
@@ -137,7 +137,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "9eedb4e0904ce1cbcbc5c51307bf15683fedd493b5985fc359f5ee94893abc4c"
+      "sha256": "34e3ff5dbb68f258e0b9c34bf246641ba17329f7d8cd8b689026553c4c34be1e"
     },
     {
       "symbol": "XRPUSDT",
@@ -146,7 +146,7 @@
       "first_open_utc": "2019-01-01T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "48f84d782f12dc1fec7a476629dbc86f7f87dab74a2ffa9e6a2f9cd433c13c78"
+      "sha256": "c3a78a3699732307c89ddf943ffe17ab77ab2356daeef551a874d2a327d5eae8"
     },
     {
       "symbol": "XRPUSDT",
@@ -172,7 +172,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "b34a014764b2c7dec7f621362a57409a10daab3d8eadc4a9ce2c62e6cc70a0f7"
+      "sha256": "4976541a92a676318936018d0d2738ba6fb9e65b7d811d27542f4e4b5b6eaec2"
     },
     {
       "symbol": "ADAUSDT",
@@ -181,7 +181,7 @@
       "first_open_utc": "2019-01-01T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "a5e9fa5a8a0ce090a4475a5e58aeba71711eb72506545d0be827ead654e697be"
+      "sha256": "3a66558dccbe2a893035ff0b5cad4b4de27fbd51883136c3becfd51dc12effc8"
     },
     {
       "symbol": "ADAUSDT",
@@ -207,7 +207,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "70a58a440c0e43cfd0ea354541939949a5adf7cfa88cc846bb110be17c7f1096"
+      "sha256": "aa7204c85d768def10d18f7e3300ad5d8df5f1c041ae0b22caf1a6c34787cc0f"
     },
     {
       "symbol": "AVAXUSDT",
@@ -216,7 +216,7 @@
       "first_open_utc": "2020-09-22T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "4438173c0741546895fa738989b168b2aa898fc538d8522c9b336541c66f1b82"
+      "sha256": "9ab5705ca1cd21c5330482e0505d948c12b70f3896eab98d120893093dfc3e11"
     },
     {
       "symbol": "AVAXUSDT",
@@ -225,7 +225,7 @@
       "first_open_utc": "2020-09-22T04:00:00Z",
       "last_open_utc": "2026-12-27T20:00:00Z",
       "gaps": [],
-      "sha256": "ff1a450261b2b1fdc4e1e59e0d2011de78ff2fdedfffd51a0b03c92f226f58d3"
+      "sha256": "ef999a203b40639d474048a063e694eb92343fb8c8c9a38dc72e0a776a83f6e0"
     },
     {
       "symbol": "LINKUSDT",
@@ -234,7 +234,7 @@
       "first_open_utc": "2019-01-16T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "b0cbbe662e2c8e38be3ff3379e4fef888ef0a708916e207f318f760332f1c0b9"
+      "sha256": "f15c1b3e9c3860bc4a9bfb1ae6312a3c40553f741412def94ae6ff1ce4efb5f8"
     },
     {
       "symbol": "LINKUSDT",
@@ -260,7 +260,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "990fe98fc29d892235ba66c9e854cac59078d458b0181b9f1c10168d96b9feb8"
+      "sha256": "c889bf15579a8d0925d232ee6646adaf7262ea3285cd2dd000508979f0b7d37a"
     },
     {
       "symbol": "DOGEUSDT",
@@ -269,7 +269,7 @@
       "first_open_utc": "2019-07-05T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "778dcc25b29a3e81651ae598437fdb986011c61e2aaefec049ef8338bb1deb7b"
+      "sha256": "95bdf4da6a6e1f7ccbd43f3ffbd56320a060d7ddabcc9d4bb90dadd37d731872"
     },
     {
       "symbol": "DOGEUSDT",
@@ -287,7 +287,7 @@
           "missing_bars": 1
         }
       ],
-      "sha256": "8ee4ac293a93a117969d9f2a6a0b5a964fa454cde9b900a3887f4ef7d7b10dd8"
+      "sha256": "b4b99bf863c1e459fc383d3ebb8e7c2175b731414a705d12fa0abbe5ef200362"
     },
     {
       "symbol": "SUIUSDT",
@@ -296,7 +296,7 @@
       "first_open_utc": "2023-05-03T00:00:00Z",
       "last_open_utc": "2026-12-27T00:00:00Z",
       "gaps": [],
-      "sha256": "5fb27e01ec3c90671fdb1f02b0245a1d69cec206eef2135eb14e2e0abebd56e5"
+      "sha256": "bd19125ba65c23c06eddd394e7c39a395c8ca1142d14d755e75ae85838c1fe1a"
     },
     {
       "symbol": "SUIUSDT",
@@ -305,7 +305,7 @@
       "first_open_utc": "2023-05-03T12:00:00Z",
       "last_open_utc": "2026-12-27T20:00:00Z",
       "gaps": [],
-      "sha256": "b47d695c384ab433e005a8a3712fd4724687c439c1fefaf49a6a3b5286b9243f"
+      "sha256": "3bc9783643a7aef270dbca47602acd03f71852d4b5e920d9b260fc3c73712da3"
     }
   ],
   "oot_start": "2021-07-01",
